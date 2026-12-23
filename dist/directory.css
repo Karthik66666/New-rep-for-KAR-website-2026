@@ -1,0 +1,21 @@
+footer.footer {flex-wrap:wrap}
+footer.kar-base {margin:0 auto;width:min(100%,1160px);padding:32px 0 80px}
+body:has(#notice) footer.kar-base {width:min(90%,1100px)}
+footer .kar-directory {
+  display:grid;grid-template-columns: .84fr 1fr 1.1fr 1.55fr;
+  width:100%;flex:0 0 100%;align-items:start;gap:32px clamp(20px,3vw,56px);
+  padding:42px 0 32px;border-block:1px solid color-mix(in srgb,currentColor 19%,transparent);
+  text-align:left;order:-1;overflow-wrap:anywhere;
+}
+.kar-directory h2 {display:flex;align-items:center;gap:10px;margin:0 0 14px;font-family:inherit;font-size:17px;font-weight:700;line-height:1.4;letter-spacing:0;color:inherit}
+.kar-directory h2::before {content:"";width:18px;height:3px;background:#ff7421;flex:none}
+.kar-directory a,.kar-access a {display:block;width:fit-content;padding:7px 0;font-size:15px;font-weight:500;line-height:1.45;letter-spacing:0;text-decoration:none;color:inherit}
+.kar-directory a:is(:hover,:focus-visible),.kar-access a:is(:hover,:focus-visible){color:#af4000;text-decoration:underline;text-underline-offset:4px}
+[data-theme=dark] .kar-directory a:is(:hover,:focus-visible){color:#ffa469}
+.kar-directory a:focus-visible,.kar-access a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.kar-access{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:16px}
+.kar-access a:last-child{margin-left:auto}
+@media(max-width:950px){footer .kar-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.kar-directory a{padding:11px 0}}
+@media(max-width:570px){footer .kar-directory{padding:30px 0;gap:28px 14px}.kar-directory h2{font-size:16px;gap:6px;margin:0 0 6px}.kar-directory h2::before{width:10px}.kar-directory div:nth-child(n+3),html:lang(ta) .kar-directory div{grid-column:1/-1}.kar-directory a{font-size:14px;min-height:44px}.kar-access a:last-child{margin-left:0}}
+@media print{footer.kar-base{display:none}}
+

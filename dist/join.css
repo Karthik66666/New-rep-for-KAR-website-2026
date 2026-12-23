@@ -1,0 +1,53 @@
+#careers.careers{padding-block:clamp(36px,5vw,72px)}
+.career-invite,.join-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:22px}
+.career-invite h2{font-size:clamp(28px,3vw,46px);margin:16px 0 10px}
+.career-invite>div:last-child{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.career-invite a:last-child,.join-more,.join summary,.join-head a,.join-head button{font-weight:650;cursor:pointer}
+#opening-count:not(:empty){background:#ff802e;color:#121924;padding:3px 9px;border-radius:20px}
+#opening-count:empty{display:none}
+body.join{--join-inset:clamp(18px,3.5vw,38px);background:var(--paper,#fff);color:var(--ink,#121924);line-height:1.55;overflow-wrap:anywhere}
+.join-head,.join main,.join .kar-base{width:min(90%,1160px);margin:auto}
+.join-head{padding-block:12px;font-size:14px;gap:12px 22px}
+.join-head a:first-child{margin-right:auto}
+.join-head button{border:1px solid var(--line);border-radius:24px;padding:9px 14px;color:inherit;background:var(--surface)}
+.join main>section{border-top:1px solid var(--line);padding:clamp(36px,5vw,70px) var(--join-inset);position:relative;isolation:isolate}
+.join small{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:#a33e00}
+[data-theme=dark] .join small{color:#ff9e56}
+.join main h1,.join main h2,.join main h3{line-height:1.12;letter-spacing:-.035em;margin:16px 0;max-width:25ch}
+.join main h1{font-size:clamp(40px,6vw,82px)}
+.join main h2{font-size:clamp(30px,4vw,50px)}
+.join main h3{font-size:24px;margin-top:28px}
+.join main p{max-width:72ch;color:var(--copy);margin:12px 0;font-size:18px;line-height:1.65}
+.join main .role p{white-space:pre-line}
+.join .join-action,.join-more{display:inline-block;margin:18px 16px 0 0}
+.join .join-action{background:#ff802e;color:#111827;padding:13px 21px;border-radius:28px;font-weight:700}
+.join main a:hover,.join-head a:hover,.career-invite a:hover{text-decoration:underline;text-underline-offset:4px}
+.join-filters,#positions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.join-filters label{font-size:14px;font-weight:600}
+.join-filters select{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:inherit;font:inherit}
+#positions{grid-template-columns:repeat(2,minmax(0,1fr))}
+#positions article,.join main #freelance{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:var(--join-inset)}
+#positions article{display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+#positions article:is(:hover,:focus-within){border-color:#ff802e;background:radial-gradient(circle at top right,#ff802e26,transparent 75%),var(--surface)}
+#positions h3{margin:14px 0 8px;max-width:none}
+#positions p,.join main .join-email,#results{font-size:16px;margin:5px 0}
+#positions a{margin-top:auto;padding-top:20px;font-weight:700}
+.join details{padding:18px 0;border-bottom:1px solid var(--line)}
+.join details a{text-decoration:underline}
+.join :focus-visible{outline:3px solid #e66c12;outline-offset:3px}
+@media(min-width:851px){.join main #freelance{background:radial-gradient(ellipse at 100% 0%,#ff802e30,transparent 60%),var(--surface)}}
+@media(max-width:960px){.join-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.join-head{justify-content:flex-start}}
+@media(max-width:720px){#positions{grid-template-columns:1fr}.join-head{gap:10px;font-size:13px}.join-head img{width:48px;height:48px}.join main p{font-size:16px}.join-filters{gap:10px}.join-filters select{padding:10px 4px}.join .join-action{margin-right:0}.join-head a:first-child{margin-right:0}}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){html[data-effects=on] #positions article:hover{transform:translateY(-4px)}}
+
+.join main>section,.join-filters select,#positions article{box-sizing:border-box}
+.join-filters label,#positions article{min-width:0}
+.join main #results{margin:16px 0}
+.join #positions{margin-top:16px}
+@media(max-width:440px){
+ .join-filters{grid-template-columns:1fr}
+ .join-filters select{padding:11px 12px}
+ .join main h1{font-size:clamp(32px,9.6vw,40px)}
+ .join main h2{font-size:clamp(26px,7.6vw,30px)}
+ .join main .join-email{font-size:14px}
+}
