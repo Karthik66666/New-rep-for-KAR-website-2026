@@ -164,3 +164,36 @@ main > section:nth-of-type(even) .ambient-glow {
 }
 @media print,(forced-colors:active){.ambient-glow,.kar-halo{display:none}}
 
+
+/* Floating preferences retain native button and select keyboard behaviour. */
+.site-preferences.icon-panel {
+  background:color-mix(in srgb,var(--paper) 86%,transparent);
+  backdrop-filter:blur(16px);
+  border-radius:18px;
+}
+.icon-panel button,.icon-panel .language-icon {
+  display:grid; place-items:center; position:relative;
+  width:44px; height:44px; padding:0; border-radius:13px; cursor:pointer;
+}
+.icon-panel svg {
+  width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.75;
+  stroke-linecap:round; stroke-linejoin:round; pointer-events:none;
+}
+.icon-panel .language-icon select {
+  position:absolute; inset:0; width:100%; height:100%; padding:0; opacity:0; cursor:pointer;
+}
+.icon-panel button:focus-visible,.icon-panel .language-icon:focus-within {
+  outline:2px solid currentColor; outline-offset:-2px;
+}
+@media (hover:hover) {
+  .icon-panel button:hover,.icon-panel .language-icon:hover {
+    color:#ae4400; background:#ff78151c; box-shadow:0 0 16px #ff781537;
+  }
+  [data-theme=dark] .icon-panel :is(button,.language-icon):hover {color:#ff984f}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) {
+  [data-effects=on] .icon-panel :is(button,.language-icon),[data-effects=on] .icon-panel svg {
+    transition:transform .2s ease,color .2s ease,box-shadow .2s ease;
+  }
+  [data-effects=on] .icon-panel :is(button,.language-icon):hover svg {transform:translateY(-2px) scale(1.08)}
+}
