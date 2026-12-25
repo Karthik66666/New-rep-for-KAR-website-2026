@@ -1,0 +1,28 @@
+#client-testimonials{
+  --voice-orange:#ff792c;
+  margin:clamp(26px,4vw,48px) auto 0;
+  max-width:1080px;
+  padding:clamp(18px,2.6vw,32px);
+  border:1px solid var(--line,#d6dce4);
+  border-radius:20px;
+  background:linear-gradient(115deg,#ff792c0d,transparent 54%),var(--surface,#fff);
+  overflow-wrap:anywhere;
+  touch-action:pan-y pinch-zoom;
+}
+#offer-testimonials #client-testimonials{margin-top:0}
+#client-testimonials .voice-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+#client-testimonials .voice-heading{display:flex;gap:10px;align-items:center;font-size:13px;letter-spacing:.08em;font-weight:700;text-transform:uppercase}
+#client-testimonials .voice-heading:before{content:"";width:22px;height:3px;background:var(--voice-orange)}
+#client-testimonials .voice-controls{display:flex;gap:10px;align-items:center;font-size:14px;font-variant-numeric:tabular-nums}
+#client-testimonials [hidden]{display:none!important}
+#client-testimonials button{background:transparent;cursor:pointer;color:inherit;border:1px solid var(--line,#bbc2cc);border-radius:50%;width:44px;height:44px;display:inline-grid;place-items:center;font:22px/1 system-ui;padding:0}
+#client-testimonials button:focus-visible{outline:3px solid var(--voice-orange);outline-offset:3px}
+#client-testimonials .voice-controls button:hover{background:var(--voice-orange);color:#111827}
+#client-testimonials figure.client-voice{padding:0 0 0 clamp(14px,2vw,24px);margin:0;border-left:3px solid var(--voice-orange)}
+#client-testimonials .client-voice blockquote{margin:0;max-width:none;font:500 clamp(17px,1.55vw,22px)/1.5 var(--heading,system-ui);letter-spacing:-.01em}
+#client-testimonials blockquote.folded{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+#client-testimonials .voice-expand{display:block;width:auto;height:auto;min-height:40px;font:inherit;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--voice-orange);border:0;border-radius:0}
+#client-testimonials .client-voice figcaption{margin:12px 0 0;font-size:15px;font-weight:600;line-height:1.5;color:inherit}
+@media(max-width:540px){#client-testimonials .voice-controls{gap:6px}#client-testimonials .voice-heading{letter-spacing:.02em;font-size:12px}#client-testimonials .voice-heading:before{display:none}#client-testimonials .voice-top{margin-bottom:10px}}
+@media(prefers-reduced-motion:no-preference){html:not([data-effects=off]) body:not(.motion-paused) #client-testimonials .voice-enter{animation:voice-in .26s ease-out}}
+@keyframes voice-in{from{opacity:.35;transform:translateX(9px)}to{opacity:1;transform:none}}
